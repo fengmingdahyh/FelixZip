@@ -42,7 +42,7 @@ FelixZip 不是简单改名或重新打包，而是在 **NanaZip 7.0.1935.0 源�
 
 - `FelixZip-Setup-7.0.1935.0-x64.exe` — Windows 10/11 x64 安装包（NSIS，可静默安装）
 - `FelixZip-7.0.1935.0-x64-portable.zip` — 便携版压缩包
-- `FelixZip-7.0.1935.0-改版源码.zip` — 修改源码归档（Releases 附件）
+- `FelixZip-7.0.1935.0-modified-source.zip` — 修改源码归档（Releases 附件）
 - `SHA256SUMS.txt` — 校验和
 
 安装：
