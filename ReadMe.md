@@ -38,10 +38,11 @@ FelixZip 不是简单改名或重新打包，而是在 **NanaZip 7.0.1935.0 源�
 
 ## 下载与使用
 
-构建产物位于本仓库 [`dist/`](dist/) 目录：
+构建产物位于本仓库 [`dist/`](dist/) 目录，也会同步发布到 [GitHub Releases](https://github.com/fengmingdahyh/FelixZip/releases)：
 
 - `FelixZip-Setup-7.0.1935.0-x64.exe` — Windows 10/11 x64 安装包（NSIS，可静默安装）
 - `FelixZip-7.0.1935.0-x64-portable.zip` — 便携版压缩包
+- `FelixZip-7.0.1935.0-改版源码.zip` — 修改源码归档（Releases 附件）
 - `SHA256SUMS.txt` — 校验和
 
 安装：
